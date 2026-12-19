@@ -19,8 +19,6 @@ I build music software and developer tools. I turned a 100-key macro pad into an
   <a href="https://github.com/roguefort-dev/RoguefortSkills"><img width="49%" src="assets/skills.svg" alt="RoguefortSkills — performance analysis for coding agents"></a>
 </p>
 
-[![Keypad firmware build](https://img.shields.io/github/actions/workflow/status/roguefort-dev/Keypad-keychron-c100-midi-pad/build_binaries.yaml?branch=main&style=flat-square&label=Keypad%20build&labelColor=262038)](https://github.com/roguefort-dev/Keypad-keychron-c100-midi-pad/actions/workflows/build_binaries.yaml) [![Latest firmware release](https://img.shields.io/github/release-date/roguefort-dev/Keypad-keychron-c100-midi-pad?display_date=published_at&dateFormat=YYYY-MM-DD&style=flat-square&label=firmware&labelColor=262038&color=ffa580)](https://github.com/roguefort-dev/Keypad-keychron-c100-midi-pad/releases/latest)
-
 ### Recent updates
 
 <!-- updates:start -->
