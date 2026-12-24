@@ -22,7 +22,7 @@ I build music software and developer tools. I turned a 100-key macro pad into an
 ### Recent updates
 
 <!-- updates:start -->
-- `23 Dec 2026` · **[RoguefortSkills](https://github.com/roguefort-dev/RoguefortSkills/commit/01de1475fde27cd6cd4ae82c537381340169c8cf)** — perf-opportunities: Caffeine added, 23 of 91 techniques kept after benchmarks
+- `24 Dec 2026` · **[RoguefortSkills](https://github.com/roguefort-dev/RoguefortSkills/commit/28a2983da66a0656626518099126039d67adaec6)** — Where it doesn't help: 440 more cards say in which cases to look at another technique, 674 in a
 - `15 Dec 2026` · **[Keypad](https://github.com/roguefort-dev/Keypad-keychron-c100-midi-pad/releases/tag/latest)** — Published a QMK firmware build for the Keychron C100.
 - `08 Dec 2026` · **[xdl](https://github.com/roguefort-dev/xdl/commit/065879eb14b896392a1e070801cacbfd052c7e33)** — Added a Windows app for saving videos from X.
 <!-- updates:end -->
